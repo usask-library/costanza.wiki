@@ -11,3 +11,7 @@ Costanza is an EZproxy configuration management system. It focuses on the manage
 - Authentication with JWT
 - Socialite integration
 - Bootstrap 4 + Font Awesome 5
+
+## Sandbox
+
+A sandbox environment, running the latest Costanza codebase, can be found at https://costanza.usask.ca/
