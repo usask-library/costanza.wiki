@@ -1,3 +1,3 @@
-[Home](wiki)
-Installing
-Accounts
+[Home](/)
+[Installing](Installing)
+[Accounts](Accounts)
