@@ -1,0 +1,3 @@
+[Home](wiki)
+Installing
+Accounts
