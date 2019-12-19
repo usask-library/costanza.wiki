@@ -1,3 +1,5 @@
-* [Home](Home)
-* [Installing](Installing)
-* [Accounts](Accounts)
+[Home](Home)
+
+[Installing](Installing)
+
+[Accounts](Accounts)
