@@ -5,4 +5,4 @@
 [Accounts](Accounts)
 
 Get Started
-* [Creating and Importing EZproxy Files](Import)
+* [Creating and Importing EZproxy Files](Getting-Started)
