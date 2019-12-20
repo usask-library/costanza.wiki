@@ -3,3 +3,6 @@
 [Installing](Installing)
 
 [Accounts](Accounts)
+
+Get Started
+* [Creating and Importing EZproxy Files](Import)
