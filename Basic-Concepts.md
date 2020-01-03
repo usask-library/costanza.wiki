@@ -30,13 +30,13 @@ HJ worldcat.org
 DJ worldcat.org
 ```
 
-Costanza stores a JSON encoded entry that simply references which stanza should be included in your EZproxy config:
+Costanza stores a JSON encoded entry that simply references which database should be included in your EZproxy config:
 
 ```JSON
 {
     "type": "stanza",
     "code": "OCLC_WorldCat_org",
-    "name": "WorldCat",
+    "name": "WorldCat.org",
     "active": false
 }
 ``` 
