@@ -3,10 +3,10 @@
 Costanza categorizes each entry in the EZproxy config as one of 5 different types:
 
 * **Comment** -- notes, descriptions or explanations that do not affect how EZproxy functions
-* **Directives** -- any EZproxy directives that are not part of a stanza. These are typically directives that control how EZproxy works
-* **Groups** -- used to organize multiple resources together in a block, typically for the purpose of restricting access to the entire set to a specific type of patron
-* **Stanzas** -- known databases or resources. There is no need to manage the individual directives for a stanza as they are maintained by OCLC or the EZproxy community.
-* **Custom Stanzas** -- stanzas that you yourself create for databases or resources not on the OCLC database list, and not contributed by others in the EZproxy community.
+* **Directive** -- any EZproxy directives that are not part of a stanza. These are typically directives that control how EZproxy works
+* **Group** -- used to organize multiple resources together in a block, typically for the purpose of restricting access to the entire set to a specific type of patron
+* **Stanza** -- known databases or resources. There is no need to manage the individual directives for a stanza as they are maintained by OCLC or the EZproxy community.
+* **Custom Stanza** -- stanzas that you yourself create for databases or resources not on the OCLC database list, and not contributed by others in the EZproxy community.
 
 Each of these entries is color coded, making them easy to differentiate.
 
