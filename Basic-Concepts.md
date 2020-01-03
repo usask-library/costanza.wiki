@@ -41,6 +41,6 @@ Costanza stores a JSON encoded entry that simply references which stanza should 
 }
 ``` 
 
-When yourE configuration is exported from Costanza for use with EZproxy, each of these database references are replaced
+When your configuration is exported from Costanza for use with EZproxy, each of these database references are replaced
 with the most up-to-date stanza for that database; your EZproxy config is therefore always kept current without the need
 for you to manually update known database stanzas.
