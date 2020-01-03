@@ -22,3 +22,7 @@ To import an existing EZproxy configuration into Costanza:
 
 * Because many EZproxy directives are position independent in the EZproxy config file, finding the correct beginning and ending of a stanza during the import process can be very difficult. Costanza will do its best to correctly identify all comments, directives and stanzas, but the imported files should be carefully reviewed
 * Costanza does not currently attempt to identify and match imported stanzas to existing OCLC databases.  Rather, it imports each stanza as a _custom stanza_.  This is due in part to the previously mentioned difficulties in identifying the correct begin and end locations of stanzas.  These custom stanzas can be replaced with the correct database entry during the edit process.
+
+# Importing a JSON File
+
+Costanza uses JSON formatted files to store EZproxy configuration information.  A future version of Costanza will allow these JSON files to be imported directly, hopefully alleviating some of the issues associated with importing and parsing EZproxy's text based config files.
