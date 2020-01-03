@@ -10,7 +10,7 @@ Costanza categorizes each entry in the EZproxy config as one of 5 different type
 
 Each of these entries is color coded, making them easy to differentiate.
 
-[[images/editor_entries.jpg]]
+[[images/editor_entries.png]]
 
 # Storage Format
 
