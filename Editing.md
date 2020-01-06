@@ -86,12 +86,12 @@ When adding a Group to Costanza, all that is required is the group name.  A comm
 
 OCLC maintains a [lengthy list of database stanzas](https://help.oclc.org/Library_Management/EZproxy/Database_stanzas).
 Those stanzas, along with a number of [user contributed stanzas](https://github.com/usask-library/ezproxy-stanzas/tree/master/contrib)
-are available in the [ezproxy-stanzas GitHub repository](https://github.com/usask-library/ezproxy-stanzas),
+are available in the [`ezproxy-stanzas` GitHub repository](https://github.com/usask-library/ezproxy-stanzas),
 which makes up the core of Costanza.  When adding any of these known databases to your EZproxy config, the only field
 required by Costanza is which database to add.  The **Stanza** drop-down menu contains a list of more than 760 known
 databases.  The list can be narrowed by typing a few characters in the **Search** field at the top of the drop-down.
 
-The default name used for teh stanza can be overridden by entering a value in the **Name** field.
+The default name used for the stanza can be overridden by entering a value in the **Name** field.
 
 A comment can be supplied if desired, and the stanza can be marked inactive using the **Inactive** checkbox. 
 
