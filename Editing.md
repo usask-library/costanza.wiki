@@ -154,5 +154,5 @@ The interface for managing rules looks like this:
 1. Rules can be deleted by clicking the delete/garbage icon
 1. A new rule can be added by first selecting the rules type.
    Costanza currently supports the ability to **Prepend** text to the beginning of a stanza,
-   **Append** text to the ent of a stanza,
+   **Append** text to the end of a stanza,
    or search and **Replace** a word or phrase
