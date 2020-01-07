@@ -106,3 +106,53 @@ The **Name** field is required, as are the **Stanza Directives**. A comment can 
 
 [[images/add_dialog_custom.png]]
 
+
+## Editing an Entry
+
+To edit an entry:
+
+1. click the action menu **⋮** to the right of the desired entry and select **Edit this entry**.
+1. A dialog box similar to the ones shown above will appear.  Make any necessary changes, then click the **Update** button 
+
+## Deleting Entries
+
+> **NOTE:** Costanza does not currently ask for confirmation before removing entries.  The actions below will immediately remove the entry from your EZproxy config
+
+To delete an entry:
+
+1. Click the action menu **⋮** to the right of the desired entry and select **Delete this entry**.
+1. The entry will **immediately** be removed from your EZproxy config
+
+
+# Processing Rules
+
+A number of stanzas require modification before they can be used with your EZproxy server.
+For example, the [Books24x7](https://help.oclc.org/Library_Management/EZproxy/Database_stanzas/Books24x7) stanza requires a site identifier, token and token key placeholders be replaced with custom values assigned to you by the vendor;
+[Kanopy](https://help.oclc.org/Library_Management/EZproxy/Database_stanzas/Kanopy) and [Naxos](https://help.oclc.org/Library_Management/EZproxy/Database_stanzas/Naxos) require a site ID placeholder to be similarly replaced;
+the [American Physiological Society](https://help.oclc.org/Library_Management/EZproxy/Database_stanzas/physiology) stanza suggests the addition of extra directives if you experience issues with PDFs.
+
+Costanza allows these processing rules to be attached to any stanza, and automatically applies them during the export process.
+Stanzas that need special handling therefore do not need to be manually modified before being used with EZproxy.
+
+Costanza knows which OCLC stanzas require processing rules, and will include them automatically when a database is added to your EZproxy config.
+For example, the default set of rules assigned when you add Books24x7 look like this: 
+
+[[images/rules_books247.png]]
+
+To view or manage processing rules:
+
+1. Find the stanza you wish to view/modify, and click to expand its details
+1. Click the **Rules** button on the right hand side
+
+The interface for managing rules looks like this:
+
+[[images/rules_layout.png]]
+
+1. Like EZproxy entries, rules can be re-ordered using the handle (**═**) on the left hand side of each
+1. Existing rules and their values are shown here
+1. Rules can be enabled and disabled easily using this toggle switch
+1. Rules can be deleted by clicking the delete/garbage icon
+1. A new rule can be added by first selecting the rules type.
+   Costanza currently supports the ability to **Prepend** text to the beginning of a stanza,
+   **Append** text to the ent of a stanza,
+   or search and **Replace** a word or phrase
