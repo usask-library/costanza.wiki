@@ -2,7 +2,7 @@
 
 To edit a file in Costanza
 
-1. Select **Edit file** from the **Action** menu, or click the **Resume** button on Costanza's home page
+1. Select **Edit file** from the **Actions** menu in the navigation bar, or click the **Resume** button on Costanza's home page
 1. From the list of files shown, click the file you would like to edit
 
 # The Editor
